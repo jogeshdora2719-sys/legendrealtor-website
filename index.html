@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LEGEND REALTOR | Howrah & Kolkata</title>
+<style>
+:root{--navy:#10243a;--gold:#d7a943;--light:#f4f6f8}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:#172333;background:var(--light)}
+header{background:var(--navy);color:white;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.brand{font-size:25px;font-weight:800;letter-spacing:1px}.brand span{color:var(--gold)}
+nav a{color:white;text-decoration:none;margin:0 8px;font-size:14px}
+.hero{padding:65px 6%;background:linear-gradient(120deg,#10243a,#254b68);color:white}
+.hero h1{font-size:clamp(30px,5vw,48px);max-width:700px;margin:0 0 15px}.hero p{font-size:18px;max-width:650px;line-height:1.6}
+.search{background:white;padding:18px;border-radius:10px;display:flex;gap:10px;flex-wrap:wrap;max-width:900px;margin-top:25px}
+input,select,button{padding:13px;border:1px solid #ccd3da;border-radius:6px;font-size:15px}input,select{flex:1;min-width:150px}button{background:var(--gold);border:0;font-weight:bold;cursor:pointer}
+main{padding:38px 6%}.section-title{font-size:28px;color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:white;padding:22px;border-radius:10px;box-shadow:0 3px 14px #12263b12}.card h3{color:var(--navy);margin-top:0}
+.card p{line-height:1.5;color:#536171}.tag{display:inline-block;background:#f8edcf;color:#6b4b08;padding:5px 9px;border-radius:20px;font-size:12px}
+.contact{background:#e8edf2;padding:30px;border-radius:12px;line-height:1.8}
+footer{background:var(--navy);color:white;padding:22px 6%;text-align:center}
+a.btn{display:inline-block;background:var(--gold);color:#172333;text-decoration:none;padding:12px 18px;border-radius:6px;font-weight:bold;margin-top:8px}
+@media(max-width:600px){header{align-items:flex-start}nav{line-height:2}.hero{padding-top:45px}}
+</style>
+</head>
+<body>
+<header><div class="brand">LEGEND <span>REALTOR</span></div><nav><a href="#properties">Properties</a><a href="#services">Services</a><a href="#contact">Contact</a></nav></header>
+<section class="hero">
+<h1>Find the Right Property with LEGEND REALTOR</h1>
+<p>Property consultancy for Howrah, Kolkata and across West Bengal. Buy, sell, rent and explore industrial land, warehouses and bank-auction properties.</p>
+<div class="search">
+<input id="keyword" placeholder="Search location or property">
+<select id="type"><option value="">All categories</option><option>Residential</option><option>Commercial</option><option>Industrial Land</option><option>Warehouse</option><option>Bank Auction / NPA</option></select>
+<button onclick="searchProperties()">Search</button>
+</div>
+<p id="searchNote" aria-live="polite"></p>
+</section>
+<main>
+<section id="properties"><h2 class="section-title">Explore Property Categories</h2><div class="grid">
+<div class="card"><span class="tag">BUY / SELL / RENT</span><h3>Residential</h3><p>Flats, houses and residential plots in Howrah and Kolkata.</p></div>
+<div class="card"><span class="tag">BUSINESS</span><h3>Commercial</h3><p>Shops, offices, showrooms and commercial spaces.</p></div>
+<div class="card"><span class="tag">INDUSTRIAL</span><h3>Industrial Land</h3><p>Land opportunities for factories and industrial projects.</p></div>
+<div class="card"><span class="tag">LOGISTICS</span><h3>Warehouse</h3><p>Warehouse and logistics space for lease or purchase.</p></div>
+<div class="card"><span class="tag">SPECIAL LISTINGS</span><h3>Bank Auction / NPA</h3><p>Explore bank-auction and distressed-property opportunities.</p></div>
+</div></section>
+<section id="services"><h2 class="section-title">Our Services</h2><div class="grid">
+<div class="card"><h3>Property Consultancy</h3><p>Buyer, seller and tenant coordination.</p></div>
+<div class="card"><h3>Industrial & Warehouse</h3><p>Land and warehouse deal facilitation.</p></div>
+<div class="card"><h3>Bank Auction Support</h3><p>Information and site-visit coordination. Buyers should independently verify title, dues and auction terms.</p></div>
+</div></section>
+<section id="contact"><h2 class="section-title">Contact LEGEND REALTOR</h2><div class="contact">
+<strong>Service Area:</strong> Howrah • Kolkata • West Bengal<br>
+<strong>Phone / WhatsApp:</strong> 9830086641<br>
+<a class="btn" href="https://wa.me/919830086641">Enquire on WhatsApp</a>
+<p>For property listings, send location, area, expected price/rent and clear photographs.</p>
+</div></section>
+</main>
+<footer>© 2026 LEGEND REALTOR • Property Consultancy • Howrah, West Bengal</footer>
+<script>
+function searchProperties(){
+ const q=document.getElementById('keyword').value.trim();
+ const t=document.getElementById('type').value;
+ document.getElementById('searchNote').textContent =
+ 'Search request: '+(q||'All locations')+' • '+(t||'All categories')+'. Please contact us for current verified listings.';
+}
+</script>
+</body></html>
